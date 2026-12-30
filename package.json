@@ -17,7 +17,7 @@
     "tailwindcss": "^3.4.19",
     "web-vitals": "^2.1.4"
   },
-  "homepage": "https://WATERFBG.github.io/SiddharthGolla",
+  "homepage": "https://siddharth-golla6.github.io/SiddharthGolla",
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
