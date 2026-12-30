@@ -24,12 +24,13 @@ const projects = [
     description:
       'Hybrid deep learning architecture for pneumonia detection from chest X-rays, outperforming traditional CNN-based models in accuracy and interpretability.',
     highlights: [
-      'Capsule Networks + Transformers for advanced feature extraction from X-rays',
-      'Dynamic Routing Attention to highlight critical regions, improving interpretability',
-      'Reduced false negatives, supporting faster and more reliable clinical screening',
+      'PyTorch CapsNet + 4-head Dynamic Routing Attention pipeline trained on Kaggle chest X-rays',
+      '0.95 ROC-AUC, 82.69% accuracy, 0.9897 recall (4 false negatives / 390) on 624 test images',
+      'Honest notes on threshold calibration, routing updates, and baselines documented in repo',
     ],
-    tags: ['TensorFlow', 'Capsule Networks', 'Transformers', 'Computer Vision', 'Python'],
+    tags: ['PyTorch', 'Capsule Networks', 'Transformers', 'Computer Vision', 'Python'],
     badge: 'IEEE Published',
+    link: 'https://github.com/Siddharth-Golla6/pneumonia-capsnet-dra',
   },
   {
     icon: <FaHeartbeat />,
@@ -78,6 +79,17 @@ export default function Projects() {
                   <span key={t} className="tag">{t}</span>
                 ))}
               </div>
+
+              {p.link && (
+                <a
+                  href={p.link}
+                  target="_blank"
+                  rel="noreferrer"
+                  style={{ display: 'inline-block', marginTop: '14px', fontSize: '0.88rem', fontWeight: 600, color: p.color, textDecoration: 'none' }}
+                >
+                  View Code &amp; Notebook →
+                </a>
+              )}
             </article>
           ))}
         </div>
