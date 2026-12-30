@@ -12,7 +12,7 @@ const skillGroups = [
     icon: <FaChartBar />,
     title: 'Data Analysis & ML',
     color: '#8b5cf6',
-    skills: ['Pandas', 'NumPy', 'Matplotlib', 'Seaborn', 'Scikit-learn', 'TensorFlow', 'LightGBM'],
+    skills: ['Pandas', 'NumPy', 'Matplotlib', 'Seaborn', 'Scikit-learn', 'PyTorch', 'TensorFlow', 'LightGBM'],
   },
   {
     icon: <FaChartBar />,
