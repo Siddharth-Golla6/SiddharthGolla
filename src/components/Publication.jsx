@@ -34,7 +34,17 @@ export default function Publication() {
             approaches while reducing false negatives in clinical screening.
           </p>
 
+          <a
+            className="pub-link"
+            href="https://github.com/Siddharth-Golla6/pneumonia-capsnet-dra"
+            target="_blank"
+            rel="noreferrer"
+          >
+            View executed PyTorch notebook &amp; metrics on GitHub →
+          </a>
+
           <div className="pub-tags">
+            <span className="tag">PyTorch</span>
             <span className="tag">Capsule Networks</span>
             <span className="tag">Transformers</span>
             <span className="tag">Medical Imaging</span>
