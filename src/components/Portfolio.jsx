@@ -130,7 +130,7 @@ function Hero() {
       </div>
 
       <div className="overflow-hidden border-b border-[#1e1e1e] py-5">
-        <Marquee items={['Python','TensorFlow','LightGBM','Streamlit','Pandas','Power BI','Scikit-learn','Transformers','Capsule Networks','IoT','Deep Learning','Business Analytics','ESP32','SQL','Tableau']} />
+        <Marquee items={['Python','PyTorch','TensorFlow','LightGBM','Streamlit','Pandas','Power BI','Scikit-learn','Transformers','Capsule Networks','IoT','Deep Learning','Business Analytics','ESP32','SQL','Tableau']} />
       </div>
     </section>
   );
@@ -267,8 +267,9 @@ function Experience() {
 /* =================== PROJECTS =================== */
 const FEATURE = {
   num: '01', title: 'Pneumonia Detection — Capsule × Transformer', category: 'Medical AI · Deep Learning',
-  description: 'A hybrid deep-learning framework combining Capsule Networks with Transformer encoders for chest X-ray classification. Introduces a novel Dynamic Routing Attention mechanism that amplifies subtle pulmonary features and outperforms CNN baselines.',
-  tags: ['TensorFlow','Capsule Networks','Transformers','Computer Vision','Python'], badge: 'IEEE Published · 2025',
+  description: 'PyTorch Capsule Network + 4-head Dynamic Routing Attention pipeline trained on Kaggle chest X-rays. Reaches 0.95 ROC-AUC, 82.69% accuracy, and 0.9897 recall (4 false negatives / 390) on 624 held-out test images, with documented calibration and architecture notes.',
+  tags: ['PyTorch','Capsule Networks','Transformers','Computer Vision','Python'], badge: 'IEEE Published · 2025',
+  url: 'https://github.com/Siddharth-Golla6/pneumonia-capsnet-dra',
 };
 const OTHER = [
   { num: '02', title: 'Employee Attrition Risk Prediction', category: 'HR Analytics · Machine Learning', description: 'Predictive system on 10,000 employee records across 35 features. Logistic Regression, Random Forest and Gradient Boosting with SMOTE class-balancing, shipped as an interactive Streamlit app.', tags: ['Python','Scikit-learn','SMOTE','Streamlit','Pandas'] },
@@ -318,6 +319,11 @@ function FeatureCard({ p }) {
           <div className="flex flex-wrap gap-x-5 gap-y-2 font-mono text-xs uppercase tracking-widest text-[#6b6b6b]">
             {p.tags.map((t) => <span key={t} className="before:mr-2 before:text-[#e8ff00] before:content-['+']">{t}</span>)}
           </div>
+          {p.url && (
+            <a href={p.url} target="_blank" rel="noreferrer" className="inline-flex w-fit items-center gap-2 border border-[#e8ff00]/40 px-4 py-2 font-mono text-xs uppercase tracking-widest text-[#e8ff00] transition-colors duration-300 hover:bg-[#e8ff00] hover:text-[#0a0a0a]">
+              View Code &amp; Notebook <ArrowUpRight size={13} />
+            </a>
+          )}
         </div>
       </article>
     </div>
@@ -364,7 +370,7 @@ function ProjectCard({ p }) {
 /* =================== SKILLS =================== */
 const SKILL_GROUPS = [
   { name: 'Languages', items: ['Python','SQL','JavaScript'] },
-  { name: 'Data Analysis & ML', items: ['Pandas','NumPy','Matplotlib','Seaborn','Scikit-learn','TensorFlow','LightGBM'] },
+  { name: 'Data Analysis & ML', items: ['Pandas','NumPy','Matplotlib','Seaborn','Scikit-learn','PyTorch','TensorFlow','LightGBM'] },
   { name: 'Visualization & BI', items: ['Power BI','Tableau','Excel','Google Analytics','Jamovi'] },
   { name: 'Dev Tools', items: ['GitHub','Git','Streamlit','Figma','Canva'] },
   { name: 'Video Editing', items: ['Premiere Pro','DaVinci Resolve','CapCut','After Effects','Color Grading','Motion Graphics'] },
@@ -420,10 +426,13 @@ function Publication() {
               A hybrid deep learning framework that fuses Capsule Networks with Transformer encoders for robust chest X-ray analysis. A novel Dynamic Routing Attention mechanism amplifies discriminative spatial features — improving sensitivity to subtle pulmonary patterns and outperforming conventional CNN baselines.
             </p>
             <div className="mt-6 flex flex-wrap gap-x-5 gap-y-2 font-mono text-xs uppercase tracking-widest text-[#6b6b6b]">
-              {['Capsule Networks','Transformers','Medical Imaging','Deep Learning','Attention Mechanisms','Computer Vision'].map((t) => (
+              {['PyTorch','Capsule Networks','Transformers','Medical Imaging','Deep Learning','Attention Mechanisms','Computer Vision'].map((t) => (
                 <span key={t} className="before:mr-2 before:text-[#e8ff00] before:content-['+']">{t}</span>
               ))}
             </div>
+            <a href="https://github.com/Siddharth-Golla6/pneumonia-capsnet-dra" target="_blank" rel="noreferrer" className="mt-7 inline-flex items-center gap-2 border border-[#1e1e1e] px-5 py-3 font-mono text-xs uppercase tracking-widest text-[#f0ede8] transition-colors duration-300 hover:border-[#e8ff00] hover:text-[#e8ff00]">
+              Executed PyTorch Notebook &amp; Metrics <ArrowUpRight size={13} />
+            </a>
           </div>
         </article>
       </div>
